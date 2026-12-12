@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "download_url": "https://github.com/TalhaaSajjad/finora-pos-updates/releases/download/v1.2.1/FinoraPOS-Setup.exe",
-  "sha256": "49c15f3df7e9cc82152882f99b2132309fa0349f5dc522ad8c9aea7fb2b89d8d",
-  "notes": "Save invoices as PDF, delete customers, cloud-sync fix and one-click Install now."
+  "version": "1.2.2",
+  "download_url": "https://github.com/TalhaaSajjad/finora-pos-updates/releases/download/v1.2.2/FinoraPOS-Setup.exe",
+  "sha256": "cb78f921d75d10ff419874c7be10462b50148f247d2b0f9a45a0d3011ccbeccc",
+  "notes": "Cloud sync now works after switching to a mobile hotspot, and the update check shows a clear message if it can't connect."
 }
