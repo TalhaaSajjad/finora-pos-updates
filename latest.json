@@ -1,0 +1,6 @@
+{
+  "version": "1.2.1",
+  "download_url": "https://github.com/TalhaaSajjad/finora-pos-updates/releases/download/v1.2.1/FinoraPOS-Setup.exe",
+  "sha256": "49c15f3df7e9cc82152882f99b2132309fa0349f5dc522ad8c9aea7fb2b89d8d",
+  "notes": "Save invoices as PDF, delete customers, cloud-sync fix and one-click Install now."
+}
