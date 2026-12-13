@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
-  "download_url": "https://github.com/TalhaaSajjad/finora-pos-updates/releases/download/v1.2.2/FinoraPOS-Setup.exe",
-  "sha256": "cb78f921d75d10ff419874c7be10462b50148f247d2b0f9a45a0d3011ccbeccc",
-  "notes": "Cloud sync now works after switching to a mobile hotspot, and the update check shows a clear message if it can't connect."
+  "version": "1.2.3",
+  "download_url": "https://github.com/TalhaaSajjad/finora-pos-updates/releases/download/v1.2.3/FinoraPOS-Setup.exe",
+  "sha256": "90c67031ad1afd41b17849f75c01ea4e7e8487d96b3aeddf4f0e882ac7b092bf",
+  "notes": "New: Restore from Atlas to bring all data back from the cloud (e.g. on a new PC), and a new PC can no longer erase the cloud copy."
 }
